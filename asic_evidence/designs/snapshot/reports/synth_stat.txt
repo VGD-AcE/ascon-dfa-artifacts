@@ -1,0 +1,69 @@
+
+21. Printing statistics.
+
+=== ascon128a_snapshot_area_min_tag_fpga_opt ===
+
+        +----------------------------Count including submodules.
+        |        +-------------------Area including submodules.
+        |        |        +----------Local count, excluding submodules.
+        |        |        |        +-Local area, excluding submodules.
+        |        |        |        | 
+    12884        -    12884        - wires
+    14030        -    14030        - wire bits
+      933        -      933        - public wires
+     2079        -     2079        - public wire bits
+       11        -       11        - ports
+     1157        -     1157        - port bits
+        -        -        -        - memories
+        -        -        -        - memory bits
+        -        -        -        - processes
+    13126 9.06E+04    13126 9.06E+04 cells
+       47  411.645       47  411.645   sky130_fd_sc_hd__a2111oi_0
+       12   90.086       12   90.086   sky130_fd_sc_hd__a211oi_1
+      240  1.2E+03      240  1.2E+03   sky130_fd_sc_hd__a21oi_1
+        1    8.758        1    8.758   sky130_fd_sc_hd__a22o_1
+      129  968.429      129  968.429   sky130_fd_sc_hd__a22oi_1
+        1    6.256        1    6.256   sky130_fd_sc_hd__a31oi_1
+        2   20.019        2   20.019   sky130_fd_sc_hd__a32o_1
+       40  150.144       40  150.144   sky130_fd_sc_hd__buf_1
+        3   60.058        3   60.058   sky130_fd_sc_hd__buf_12
+       62  310.298       62  310.298   sky130_fd_sc_hd__buf_2
+       11   82.579       11   82.579   sky130_fd_sc_hd__buf_4
+       27  304.042       27  304.042   sky130_fd_sc_hd__buf_6
+        1   15.014        1   15.014   sky130_fd_sc_hd__buf_8
+      496 1.86E+03      496 1.86E+03   sky130_fd_sc_hd__clkbuf_1
+        5   18.768        5   18.768   sky130_fd_sc_hd__clkinv_1
+     1306 3.27E+04     1306 3.27E+04   sky130_fd_sc_hd__dfrtp_1
+        1   26.275        1   26.275   sky130_fd_sc_hd__dfstp_2
+      133 1.66E+03      133 1.66E+03   sky130_fd_sc_hd__ha_1
+      732 2.75E+03      732 2.75E+03   sky130_fd_sc_hd__inv_1
+       62  232.723       62  232.723   sky130_fd_sc_hd__inv_2
+      125   1407.6      125   1407.6   sky130_fd_sc_hd__mux2_2
+      112 1.12E+03      112 1.12E+03   sky130_fd_sc_hd__mux2i_1
+     5577 2.09E+04     5577 2.09E+04   sky130_fd_sc_hd__nand2_1
+       60   375.36       60   375.36   sky130_fd_sc_hd__nand2_2
+        1   11.261        1   11.261   sky130_fd_sc_hd__nand2_4
+      811 4.06E+03      811 4.06E+03   sky130_fd_sc_hd__nand3_1
+        4   40.038        4   40.038   sky130_fd_sc_hd__nand3_2
+        3    52.55        3    52.55   sky130_fd_sc_hd__nand3_4
+       18   135.13       18   135.13   sky130_fd_sc_hd__nand3b_1
+      344 2.15E+03      344 2.15E+03   sky130_fd_sc_hd__nand4_1
+      756 2.84E+03      756 2.84E+03   sky130_fd_sc_hd__nor2_1
+       27  168.912       27  168.912   sky130_fd_sc_hd__nor2_2
+       21  105.101       21  105.101   sky130_fd_sc_hd__nor3_1
+        6   37.536        6   37.536   sky130_fd_sc_hd__nor4_1
+      112  980.941      112  980.941   sky130_fd_sc_hd__o2111ai_1
+       11  110.106       11  110.106   sky130_fd_sc_hd__o211a_1
+       10   75.072       10   75.072   sky130_fd_sc_hd__o211ai_1
+      706 3.53E+03      706 3.53E+03   sky130_fd_sc_hd__o21ai_0
+        1    5.005        1    5.005   sky130_fd_sc_hd__o21ai_1
+        1    7.507        1    7.507   sky130_fd_sc_hd__o21bai_1
+      141 1.23E+03      141 1.23E+03   sky130_fd_sc_hd__o221ai_1
+       47  294.032       47  294.032   sky130_fd_sc_hd__o22ai_1
+        9   56.304        9   56.304   sky130_fd_sc_hd__or2_2
+      362 3.17E+03      362 3.17E+03   sky130_fd_sc_hd__xnor2_1
+      550  4817.12      550  4817.12   sky130_fd_sc_hd__xor2_1
+
+   Chip area for module '\ascon128a_snapshot_area_min_tag_fpga_opt': 90583.126400
+     of which used for sequential elements: 32707.619200 (36.11%)
+

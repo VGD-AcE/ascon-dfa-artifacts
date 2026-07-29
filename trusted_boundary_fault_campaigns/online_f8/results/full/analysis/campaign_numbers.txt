@@ -1,0 +1,6 @@
+Total trials: 105
+Unchanged output: 20
+Standard-domain bypass: 3
+Authorized path locked: 1
+Authorized output error: 38
+Lock-domain variation: 43

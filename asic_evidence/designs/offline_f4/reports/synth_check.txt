@@ -1,0 +1,4 @@
+
+20. Executing CHECK pass (checking for obvious problems).
+Checking module ascon128a_islock_post_offline_f4...
+Found and reported 0 problems.

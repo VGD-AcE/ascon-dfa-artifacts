@@ -1,0 +1,29 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Large generated implementation products
+*.odb
+*.gds
+*.gdsii
+*.def
+*.spef
+*.dcp
+*.bit
+*.wdb
+*.ltx
+*.vvp
+*.fst
+
+# Reproduced campaign outputs
+build/
+results/reproduced_smoke/
+results/reproduced_full/
+
+# Local archives
+*.zip
+*.tar
+*.tar.gz

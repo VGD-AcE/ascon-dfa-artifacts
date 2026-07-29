@@ -1,0 +1,5 @@
+design,vectorless_internal_power_w,vectorless_switching_power_w,vectorless_leakage_power_w,vectorless_total_power_w,interpretation
+Baseline,0.0193517,0.0432973,4.62713e-08,0.062649,Retained only as an OpenROAD default-activity control; not used for cross-design runtime-power or energy comparison.
+Recommended Snapshot,0.0273628,0.0526018,5.32561e-08,0.0799646,Retained only as an OpenROAD default-activity control; not used for cross-design runtime-power or energy comparison.
+POST-S-BOX Offline Folded-4,0.030162,0.0731458,6.16653e-08,0.103308,Retained only as an OpenROAD default-activity control; not used for cross-design runtime-power or energy comparison.
+POST-S-BOX Online Folded-8,0.0116139,0.00465661,8.90743e-08,0.0162706,Retained only as an OpenROAD default-activity control; not used for cross-design runtime-power or energy comparison.

@@ -1,0 +1,22 @@
+ASIC implementation and final power conditions
+==============================================
+Technology library : SKY130HD
+Liberty corner     : sky130_fd_sc_hd__tt_025C_1v80
+Process corner     : Typical
+Temperature        : 25 degrees Celsius
+Supply voltage     : 1.80 V
+Clock period       : 10 ns
+Clock frequency    : 100 MHz
+Area/timing source : final routed OpenROAD designs
+Main power method  : eight-vector zero-delay final-netlist VCD-annotated post-route estimation
+VCD scope          : tb_power/dut
+Annotation         : 99.62% to 99.75% of reportable pins
+Diagnostic control : original vectorless/default-activity reports retained for traceability only
+
+Limitations
+===========
+1. Timing covers one TT, 25 C, 1.8-V corner, not all PVT corners.
+2. Power is pre-silicon Liberty/SPEF estimation, not silicon measurement.
+3. Zero-delay VCD does not include delay-induced glitches.
+4. Offline Folded-4 excludes external trusted H/H^-1 generation and provisioning.
+5. Online Folded-8 includes internal generation and has variable rejection-sampling latency.

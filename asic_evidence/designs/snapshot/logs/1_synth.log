@@ -1,0 +1,20 @@
+OpenROAD 26Q3-771-g7cfb2105c9 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+read_liberty /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+link_design ascon128a_snapshot_area_min_tag_fpga_opt
+read_sdc /work/results/sky130hd/ascon_snapshot/base/1_2_yosys.sdc
+source /OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+eliminate_dead_logic
+Removed 0 unused instances and 0 unused nets.
+Design area 90583 um^2 100% utilization.
+write_db /work/results/sky130hd/ascon_snapshot/base/1_synth.odb
+write_sdc -no_timestamp /work/results/sky130hd/ascon_snapshot/base/1_synth.sdc
+Elapsed time: 0:00.58[h:]min:sec. CPU time: user 0.50 sys 0.08 (99%). Peak memory: 158176KB.
+Log                       Ext     Elapsed/s Peak Memory/MB sha1sum result [0:20)
+1_synth                   .odb            0            154 e6882216647cb97f5729
+1_synth                   .sdc                             25bcb2c39ac7fc4e3c2f

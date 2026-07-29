@@ -1,0 +1,4 @@
+
+20. Executing CHECK pass (checking for obvious problems).
+Checking module ascon128a_base_fpga...
+Found and reported 0 problems.

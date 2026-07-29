@@ -1,0 +1,5 @@
+design_id,design,orfs_directory,fpga_reference_cycles,cycles_min,cycles_max,cycles_avg,hgen_min,hgen_max,hgen_avg,annotated,unannotated,annotation_percent,sequential_mw,combinational_mw,clock_mw,total_mw,power_overhead_percent,latency_energy_nj,window_energy_nj,window_energy_overhead_percent
+baseline,Baseline,ascon_base,74,74,74,74.0,,,,40236,101,99.7496,4.96,7.11,4.47,16.5,0.0,12.21,12.5606,0.0
+snapshot,Recommended Snapshot,ascon_snapshot,75,75,75,75.0,,,,46598,137,99.7069,6.71,7.39,6.66,20.8,26.06,15.6,16.042,27.7168
+offline_f4,POST-S-BOX Offline Folded-4,ascon_islock_post_offline_f4_min,109,108,108,108.0,,,,60123,228,99.6222,4.32,11.8,4.97,21.1,27.88,22.788,23.2364,84.9943
+online_f8,POST-S-BOX Online Folded-8,ascon_islock_post_online_f8,547,464,525,479.125,371,432,386.125,91346,325,99.6455,6.32,3.65,8.73,18.7,13.33,89.5964,89.9938,616.4769

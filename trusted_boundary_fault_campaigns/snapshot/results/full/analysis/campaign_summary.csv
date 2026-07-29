@@ -1,0 +1,5 @@
+campaign_id,campaign,trials,fault_fired,boundary_fired,raw_mismatch,correct_output_released,faulty_output_rejected,faulty_output_released,timeout_no_output,unknown_x
+0,CLEAN,1,0,0,0,1,0,0,0,0
+1,ONE_SIDED,1600,1600,0,1156,444,1156,0,0,0
+2,MATCHED,960,960,0,0,222,0,738,0,0
+3,DATA_CONTROL,1280,1280,704,384,768,0,512,0,0

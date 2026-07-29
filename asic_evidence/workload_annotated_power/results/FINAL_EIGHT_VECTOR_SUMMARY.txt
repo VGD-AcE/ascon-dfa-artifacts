@@ -1,0 +1,31 @@
+Eight-vector workload-annotated post-route power summary
+SKY130HD TT, 25 C, 1.8 V, 100 MHz
+
+Baseline
+  cycles: min=74, max=74, avg=74.000
+  annotation: 99.7496% (40236 annotated, 101 unannotated)
+  power: total=16.5000 mW, sequential=4.9600 mW, combinational=7.1100 mW, clock=4.4700 mW
+  latency-based energy=12.2100 nJ, captured-window energy/vector=12.5606 nJ
+  versus baseline: power=+0.00%, latency-energy=+0.00%
+
+Snapshot
+  cycles: min=75, max=75, avg=75.000
+  annotation: 99.7069% (46598 annotated, 137 unannotated)
+  power: total=20.8000 mW, sequential=6.7100 mW, combinational=7.3900 mW, clock=6.6600 mW
+  latency-based energy=15.6000 nJ, captured-window energy/vector=16.0420 nJ
+  versus baseline: power=+26.06%, latency-energy=+27.76%
+
+Offline Folded-4
+  cycles: min=108, max=108, avg=108.000
+  annotation: 99.6222% (60123 annotated, 228 unannotated)
+  power: total=21.1000 mW, sequential=4.3200 mW, combinational=11.8000 mW, clock=4.9700 mW
+  latency-based energy=22.7880 nJ, captured-window energy/vector=23.2364 nJ
+  versus baseline: power=+27.88%, latency-energy=+86.63%
+
+Online Folded-8
+  cycles: min=464, max=525, avg=479.125
+  hgen: min=371, max=432, avg=386.125
+  annotation: 99.6455% (91346 annotated, 325 unannotated)
+  power: total=18.7000 mW, sequential=6.3200 mW, combinational=3.6500 mW, clock=8.7300 mW
+  latency-based energy=89.5964 nJ, captured-window energy/vector=89.9938 nJ
+  versus baseline: power=+13.33%, latency-energy=+633.80%

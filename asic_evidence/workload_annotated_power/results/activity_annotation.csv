@@ -1,0 +1,5 @@
+design,annotated_pins,unannotated_pins,annotation_percent
+Baseline,40236,101,99.7496
+Recommended Snapshot,46598,137,99.7069
+POST-S-BOX Offline Folded-4,60123,228,99.6222
+POST-S-BOX Online Folded-8,91346,325,99.6455

@@ -1,0 +1,24 @@
+CLEAN_EQUIVALENCE_PASS latency=75
+Completed single-transient target 1
+Completed single-transient target 2
+Completed single-transient target 3
+Completed single-transient target 4
+Completed single-transient target 5
+Completed common/persistent target 6
+Completed common/persistent target 7
+Completed common/persistent target 8
+Completed adaptive boundary mode 1
+Completed adaptive boundary mode 2
+Completed adaptive boundary mode 3
+Completed adaptive boundary mode 4
+============================================================
+SNAPSHOT TRUSTED-BOUNDARY CAMPAIGN COMPLETE
+SCAN_BITS             : 320
+Total trials          : 3841
+Safe correct          : 1435
+Safe reject           : 1156
+Unsafe escape         : 1250
+Timeout               : 0
+Unknown/X             : 0
+CSV                    : snapshot_trusted_boundary_results.csv
+============================================================

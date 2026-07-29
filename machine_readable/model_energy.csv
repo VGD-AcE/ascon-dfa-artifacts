@@ -1,0 +1,5 @@
+design,clock_frequency_hz,gate_level_cycles_min,gate_level_cycles_max,gate_level_cycles_average,workload_annotated_total_power_w,latency_based_energy_nj,captured_window_energy_nj_per_vector,interpretation
+Baseline,100000000,74,74,74.0,0.0165,12.21,12.5606,Eight-vector zero-delay final-netlist VCD-annotated post-route estimate; not silicon measurement and does not include delay-induced glitches.
+Recommended Snapshot,100000000,75,75,75.0,0.0208,15.6,16.042,Eight-vector zero-delay final-netlist VCD-annotated post-route estimate; not silicon measurement and does not include delay-induced glitches.
+POST-S-BOX Offline Folded-4,100000000,108,108,108.0,0.0211,22.788,23.2364,Eight-vector zero-delay final-netlist VCD-annotated post-route estimate; not silicon measurement and does not include delay-induced glitches.
+POST-S-BOX Online Folded-8,100000000,464,525,479.125,0.018699999999999998,89.5964,89.9938,Eight-vector zero-delay final-netlist VCD-annotated post-route estimate; not silicon measurement and does not include delay-induced glitches.

@@ -1,0 +1,57 @@
+{
+  "experiment_id": "ascon_activity_power_eight_vector",
+  "technology": "SKY130HD",
+  "corner": "sky130_fd_sc_hd__tt_025C_1v80",
+  "temperature_c": 25,
+  "voltage_v": 1.8,
+  "clock_period_ns": 10.0,
+  "clock_frequency_hz": 100000000,
+  "simulation": {
+    "type": "zero-delay post-route gate-level VCD",
+    "scope": "tb_power/dut",
+    "default_full_vectors": 8,
+    "known_vector_index": 0,
+    "authorized_islock_execution": true
+  },
+  "designs": {
+    "baseline": {
+      "orfs_design": "ascon_base",
+      "evidence_design": "baseline",
+      "top": "ascon128a_base_fpga",
+      "latency_cycles": 74
+    },
+    "snapshot": {
+      "orfs_design": "ascon_snapshot",
+      "evidence_design": "snapshot",
+      "top": "ascon128a_snapshot_area_min_tag_fpga_opt",
+      "latency_cycles": 75
+    },
+    "offline_f4": {
+      "orfs_design": "ascon_islock_post_offline_f4_min",
+      "evidence_design": "offline_f4",
+      "top": "ascon128a_islock_post_offline_f4",
+      "latency_cycles": {
+        "fixed_input_reference_cycles": 109,
+        "gate_level_observed": 108
+      },
+      "boundary_note": "External H/Hinv generation and provisioning are excluded."
+    },
+    "online_f8": {
+      "orfs_design": "ascon_islock_post_online_f8",
+      "evidence_design": "online_f8",
+      "top": "ascon128a_islock_post_online_f8",
+      "latency_cycles": {
+        "fixed_input_reference_cycles": 547,
+        "gate_level_observed_min": 464,
+        "gate_level_observed_max": 525,
+        "gate_level_observed_average": 479.125
+      },
+      "boundary_note": "Internal PRESENT PRG, rejection sampling, Fisher-Yates generation and H/Hinv storage are included.",
+      "h_generation_cycles": {
+        "min": 371,
+        "max": 432,
+        "average": 386.125
+      }
+    }
+  }
+}

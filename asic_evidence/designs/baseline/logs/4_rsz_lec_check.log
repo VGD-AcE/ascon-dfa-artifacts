@@ -1,0 +1,90 @@
+[2026-07-25 12:33:09.321] [miter_logger] [info] MiterStrategy::run starting
+[2026-07-25 12:33:09.321] [miter_logger] [info] Collecting POs for design 0: ascon128a_base_fpga
+
+[2026-07-25 12:33:09.390] [miter_logger] [info] Collected 1627 PIs for design 0
+
+[2026-07-25 12:33:09.390] [miter_logger] [info] Collected 2097 POs for design 0
+
+[2026-07-25 12:33:09.390] [miter_logger] [info] design 0 PI summary by model/term (1627 total terminals, 11 unique rows):
+| Model                    | Term  | Count |
+|--------------------------|-------|-------|
+| sky130_fd_sc_hd__dfrtp_1 | Q     |   850 |
+| ascon128a_base_fpga      | ad    |   256 |
+| ascon128a_base_fpga      | pt    |   256 |
+| ascon128a_base_fpga      | key   |   128 |
+| ascon128a_base_fpga      | nonce |   128 |
+| sky130_fd_sc_hd__dfrtp_4 | Q     |     4 |
+| ascon128a_base_fpga      | clk   |     1 |
+| ascon128a_base_fpga      | rst_n |     1 |
+| ascon128a_base_fpga      | start |     1 |
+| sky130_fd_sc_hd__dfrtp_2 | Q     |     1 |
+| sky130_fd_sc_hd__dfstp_2 | Q     |     1 |
+
+[2026-07-25 12:33:09.390] [miter_logger] [info] design 0 PO summary by model/term (2097 total terminals, 11 unique rows):
+| Model                    | Term | Count |
+|--------------------------|------|-------|
+| sky130_fd_sc_hd__dfrtp_1 | CLK  |   850 |
+| sky130_fd_sc_hd__dfrtp_1 | D    |   850 |
+| ascon128a_base_fpga      | ct   |   256 |
+| ascon128a_base_fpga      | tag  |   128 |
+| sky130_fd_sc_hd__dfrtp_4 | CLK  |     4 |
+| sky130_fd_sc_hd__dfrtp_4 | D    |     4 |
+| ascon128a_base_fpga      | done |     1 |
+| sky130_fd_sc_hd__dfrtp_2 | CLK  |     1 |
+| sky130_fd_sc_hd__dfrtp_2 | D    |     1 |
+| sky130_fd_sc_hd__dfstp_2 | CLK  |     1 |
+| sky130_fd_sc_hd__dfstp_2 | D    |     1 |
+
+[2026-07-25 12:33:09.391] [miter_logger] [info] Collecting POs for design 1: ascon128a_base_fpga
+
+[2026-07-25 12:33:09.420] [miter_logger] [info] Collected 1627 PIs for design 1
+
+[2026-07-25 12:33:09.420] [miter_logger] [info] Collected 2097 POs for design 1
+
+[2026-07-25 12:33:09.421] [miter_logger] [info] design 1 PI summary by model/term (1627 total terminals, 11 unique rows):
+| Model                    | Term  | Count |
+|--------------------------|-------|-------|
+| sky130_fd_sc_hd__dfrtp_1 | Q     |   850 |
+| ascon128a_base_fpga      | ad    |   256 |
+| ascon128a_base_fpga      | pt    |   256 |
+| ascon128a_base_fpga      | key   |   128 |
+| ascon128a_base_fpga      | nonce |   128 |
+| sky130_fd_sc_hd__dfrtp_4 | Q     |     4 |
+| ascon128a_base_fpga      | clk   |     1 |
+| ascon128a_base_fpga      | rst_n |     1 |
+| ascon128a_base_fpga      | start |     1 |
+| sky130_fd_sc_hd__dfrtp_2 | Q     |     1 |
+| sky130_fd_sc_hd__dfstp_2 | Q     |     1 |
+
+[2026-07-25 12:33:09.421] [miter_logger] [info] design 1 PO summary by model/term (2097 total terminals, 11 unique rows):
+| Model                    | Term | Count |
+|--------------------------|------|-------|
+| sky130_fd_sc_hd__dfrtp_1 | CLK  |   850 |
+| sky130_fd_sc_hd__dfrtp_1 | D    |   850 |
+| ascon128a_base_fpga      | ct   |   256 |
+| ascon128a_base_fpga      | tag  |   128 |
+| sky130_fd_sc_hd__dfrtp_4 | CLK  |     4 |
+| sky130_fd_sc_hd__dfrtp_4 | D    |     4 |
+| ascon128a_base_fpga      | done |     1 |
+| sky130_fd_sc_hd__dfrtp_2 | CLK  |     1 |
+| sky130_fd_sc_hd__dfrtp_2 | D    |     1 |
+| sky130_fd_sc_hd__dfstp_2 | CLK  |     1 |
+| sky130_fd_sc_hd__dfstp_2 | D    |     1 |
+
+[2026-07-25 12:33:09.421] [miter_logger] [info] normalizeInputs: starting
+[2026-07-25 12:33:09.422] [miter_logger] [info] size of common inputs: 1627
+[2026-07-25 12:33:09.422] [miter_logger] [info] size of diff0 inputs: 0
+[2026-07-25 12:33:09.422] [miter_logger] [info] size of diff1 inputs: 0
+[2026-07-25 12:33:09.422] [miter_logger] [info] normalizeOutputs: starting
+[2026-07-25 12:33:09.424] [miter_logger] [info] size of common outputs: 2097
+[2026-07-25 12:33:09.424] [miter_logger] [info] size of diff0 outputs: 0
+[2026-07-25 12:33:09.424] [miter_logger] [info] size of diff1 outputs: 0
+[2026-07-25 12:33:09.424] [miter_logger] [info] size of PIs in circuit 0: 1627
+[2026-07-25 12:33:09.424] [miter_logger] [info] size of PIs in circuit 1: 1627
+[2026-07-25 12:33:09.424] [miter_logger] [info] size of POs in circuit 0: 2097
+[2026-07-25 12:33:09.424] [miter_logger] [info] size of POs in circuit 1: 2097
+[2026-07-25 12:33:09.627] [miter_logger] [info] Building miter expression
+[2026-07-25 12:33:09.627] [miter_logger] [info] Finished building miter expression
+[2026-07-25 12:33:09.627] [miter_logger] [info] SAT solver starting
+[2026-07-25 12:33:09.627] [miter_logger] [info] SAT solver finished: UNSAT
+[2026-07-25 12:33:09.627] [miter_logger] [info] Circuits are IDENTICAL

@@ -1,0 +1,4 @@
+VCD info: dumpfile ascon_islock_post_online_f8.vcd opened for output.
+POST_ONLINE_F8_OK latency=547
+POST_ONLINE_F8_BAD latency=547
+PASS: complete POST-S-BOX online Folded-8 IS-Lock

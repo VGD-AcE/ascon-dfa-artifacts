@@ -1,0 +1,4 @@
+VCD info: dumpfile islock_post_offline_f4_min.vcd opened for output.
+POST_OFFLINE_F4_OK latency=109
+POST_OFFLINE_F4_BAD latency=109
+PASS: shared-H POST-S-BOX offline Folded-4

@@ -1,0 +1,164 @@
+
+==========================================================================
+floorplan final report_tns
+--------------------------------------------------------------------------
+tns max 0.00
+
+==========================================================================
+floorplan final report_wns
+--------------------------------------------------------------------------
+wns max 0.00
+
+==========================================================================
+floorplan final report_worst_slack
+--------------------------------------------------------------------------
+worst slack max 4.97
+
+==========================================================================
+floorplan final report_clock_min_period
+--------------------------------------------------------------------------
+core_clock period_min = 5.03 fmax = 198.86
+
+==========================================================================
+floorplan final report_checks -path_delay min
+--------------------------------------------------------------------------
+Startpoint: fsm[4]$_DFF_PN0_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: fsm[16]$_DFF_PN0_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                  0.00    0.00    0.00 ^ fsm[4]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+     2    0.00    0.06    0.31    0.31 ^ fsm[4]$_DFF_PN0_/Q (sky130_fd_sc_hd__dfrtp_1)
+                                         fsm[4] (net)
+                  0.06    0.00    0.31 ^ fsm[16]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)
+                                  0.31   data arrival time
+
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          0.10    0.10   clock uncertainty
+                          0.00    0.10   clock reconvergence pessimism
+                                  0.10 ^ fsm[16]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                         -0.04    0.06   library hold time
+                                  0.06   data required time
+-----------------------------------------------------------------------------
+                                  0.06   data required time
+                                 -0.31   data arrival time
+-----------------------------------------------------------------------------
+                                  0.25   slack (MET)
+
+
+
+==========================================================================
+floorplan final report_checks -path_delay max
+--------------------------------------------------------------------------
+Startpoint: hk[30] (input port clocked by core_clock)
+Endpoint: auth_valid (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          2.00    2.00 v input external delay
+     1    0.00    0.00    0.00    2.00 v hk[30] (in)
+                                         hk[30] (net)
+                  0.00    0.00    2.00 v _19821_/A (sky130_fd_sc_hd__xor2_1)
+     1    0.00    0.04    0.13    2.13 v _19821_/X (sky130_fd_sc_hd__xor2_1)
+                                         _13317_ (net)
+                  0.04    0.00    2.13 v _19825_/A (sky130_fd_sc_hd__nor4b_1)
+     1    0.00    0.23    0.27    2.41 ^ _19825_/Y (sky130_fd_sc_hd__nor4b_1)
+                                         _13321_ (net)
+                  0.23    0.00    2.41 ^ _19836_/B (sky130_fd_sc_hd__nand4_1)
+     1    0.00    0.08    0.10    2.51 v _19836_/Y (sky130_fd_sc_hd__nand4_1)
+                                         _13332_ (net)
+                  0.08    0.00    2.51 v _19858_/B (sky130_fd_sc_hd__or3_1)
+     2    0.00    0.08    0.36    2.87 v _19858_/X (sky130_fd_sc_hd__or3_1)
+                                         _13354_ (net)
+                  0.08    0.00    2.87 v _32560_/B (sky130_fd_sc_hd__nor2_1)
+     1    0.00    0.04    0.06    2.93 ^ _32560_/Y (sky130_fd_sc_hd__nor2_1)
+                                         auth_valid (net)
+                  0.04    0.00    2.93 ^ auth_valid (out)
+                                  2.93   data arrival time
+
+                  0.00   10.00   10.00   clock core_clock (rise edge)
+                          0.00   10.00   clock network delay (ideal)
+                         -0.10    9.90   clock uncertainty
+                          0.00    9.90   clock reconvergence pessimism
+                         -2.00    7.90   output external delay
+                                  7.90   data required time
+-----------------------------------------------------------------------------
+                                  7.90   data required time
+                                 -2.93   data arrival time
+-----------------------------------------------------------------------------
+                                  4.97   slack (MET)
+
+
+
+==========================================================================
+floorplan final report_checks -unconstrained
+--------------------------------------------------------------------------
+Startpoint: hk[30] (input port clocked by core_clock)
+Endpoint: auth_valid (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          2.00    2.00 v input external delay
+     1    0.00    0.00    0.00    2.00 v hk[30] (in)
+                                         hk[30] (net)
+                  0.00    0.00    2.00 v _19821_/A (sky130_fd_sc_hd__xor2_1)
+     1    0.00    0.04    0.13    2.13 v _19821_/X (sky130_fd_sc_hd__xor2_1)
+                                         _13317_ (net)
+                  0.04    0.00    2.13 v _19825_/A (sky130_fd_sc_hd__nor4b_1)
+     1    0.00    0.23    0.27    2.41 ^ _19825_/Y (sky130_fd_sc_hd__nor4b_1)
+                                         _13321_ (net)
+                  0.23    0.00    2.41 ^ _19836_/B (sky130_fd_sc_hd__nand4_1)
+     1    0.00    0.08    0.10    2.51 v _19836_/Y (sky130_fd_sc_hd__nand4_1)
+                                         _13332_ (net)
+                  0.08    0.00    2.51 v _19858_/B (sky130_fd_sc_hd__or3_1)
+     2    0.00    0.08    0.36    2.87 v _19858_/X (sky130_fd_sc_hd__or3_1)
+                                         _13354_ (net)
+                  0.08    0.00    2.87 v _32560_/B (sky130_fd_sc_hd__nor2_1)
+     1    0.00    0.04    0.06    2.93 ^ _32560_/Y (sky130_fd_sc_hd__nor2_1)
+                                         auth_valid (net)
+                  0.04    0.00    2.93 ^ auth_valid (out)
+                                  2.93   data arrival time
+
+                  0.00   10.00   10.00   clock core_clock (rise edge)
+                          0.00   10.00   clock network delay (ideal)
+                         -0.10    9.90   clock uncertainty
+                          0.00    9.90   clock reconvergence pessimism
+                         -2.00    7.90   output external delay
+                                  7.90   data required time
+-----------------------------------------------------------------------------
+                                  7.90   data required time
+                                 -2.93   data arrival time
+-----------------------------------------------------------------------------
+                                  4.97   slack (MET)
+
+
+
+==========================================================================
+floorplan final report_power
+--------------------------------------------------------------------------
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             4.63e-03   2.73e-04   1.11e-08   4.91e-03  10.5%
+Combinational          1.95e-02   2.23e-02   4.12e-08   4.18e-02  89.5%
+Clock                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  2.42e-02   2.26e-02   5.23e-08   4.67e-02 100.0%
+                          51.7%      48.3%       0.0%

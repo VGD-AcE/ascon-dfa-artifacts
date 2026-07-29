@@ -1,0 +1,6 @@
+campaign,trials,unchanged_output,standard_domain_bypass,authorized_path_locked,authorized_output_error,lock_domain_variation,timeout_no_output,unknown_x,invalid_h,inverse_failure
+CLEAN,2,2,0,0,0,0,0,0,0,0
+DOMAIN_CONTROL,4,0,3,1,0,0,0,0,0,0
+TABLE_ENTRY,64,4,0,0,30,30,0,0,32,64
+GENERATION_FLOW,25,9,0,0,8,8,0,0,18,22
+PRG_STATE,10,5,0,0,0,5,0,0,0,0

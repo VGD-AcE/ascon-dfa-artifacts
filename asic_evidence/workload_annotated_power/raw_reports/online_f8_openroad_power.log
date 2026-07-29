@@ -1,0 +1,20 @@
+# Reviewer-facing OpenROAD power-report extract
+# Exact accepted values from the final eight-vector workload-annotated run.
+# Docker-launcher and unrelated OpenROAD startup text are omitted.
+
+Design: POST-S-BOX Online Folded-8
+Corner: SKY130HD TT, 25 C, 1.8 V
+Clock: 100 MHz (10 ns)
+VCD scope: tb_power/dut
+Annotated pin activities: 91346
+Unannotated pin activities: 325
+Annotation coverage: 99.6455%
+
+Group,total_power_W
+Sequential,6.320000e-03
+Combinational,3.650000e-03
+Clock,8.730000e-03
+Total,1.870000e-02
+
+Total power: 18.7000 mW
+Captured-window energy per vector: 89.9938 nJ

@@ -1,0 +1,5 @@
+design,cycles_min,cycles_max,cycles_average,hgen_cycles_min,hgen_cycles_max,hgen_cycles_average,captured_window_energy_nj_per_vector,energy_overhead_vs_baseline_percent
+Baseline,74,74,74.0,,,,12.5606,0.0
+Recommended Snapshot,75,75,75.0,,,,16.042,27.7168
+POST-S-BOX Offline Folded-4,108,108,108.0,,,,23.2364,84.9943
+POST-S-BOX Online Folded-8,464,525,479.125,371,432,386.125,89.9938,616.4769

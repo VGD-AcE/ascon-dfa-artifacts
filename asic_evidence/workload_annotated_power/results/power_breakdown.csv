@@ -1,0 +1,5 @@
+design,sequential_power_mw,combinational_power_mw,clock_power_mw,total_power_mw,power_overhead_vs_baseline_percent
+Baseline,4.96,7.11,4.47,16.5,0.0
+Recommended Snapshot,6.71,7.39,6.66,20.8,26.06
+POST-S-BOX Offline Folded-4,4.32,11.8,4.97,21.1,27.88
+POST-S-BOX Online Folded-8,6.32,3.65,8.73,18.7,13.33

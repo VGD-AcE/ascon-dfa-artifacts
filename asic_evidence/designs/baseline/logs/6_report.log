@@ -1,0 +1,72 @@
+OpenROAD 26Q3-771-g7cfb2105c9 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+read_liberty /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /work/results/sky130hd/ascon_base/base/6_1_fill.odb
+read_sdc /work/results/sky130hd/ascon_base/base/6_1_fill.sdc
+source /OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+write_db /work/results/sky130hd/ascon_base/base/6_final.odb
+write_sdc -no_timestamp /work/results/sky130hd/ascon_base/base/6_final.sdc
+Deleted 0 routing obstructions
+Warning: master sky130_ef_sc_hd__decap_12 has signal pins but no liberty cell
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[WARNING RCX-0514] The ext_model_file option is deprecated. Use set_extraction_rules_file command instead.
+[INFO RCX-0435] Reading extraction model file /OpenROAD-flow-scripts/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation ascon128a_base_fpga (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 46077 rc segments
+[INFO RCX-0439] Coupling Cap extraction ascon128a_base_fpga ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 52% of 101941 wires extracted
+[INFO RCX-0442] 100% of 101941 wires extracted
+[INFO RCX-0045] Extract 13569 nets, 59644 rsegs, 59644 caps, 126170 ccs
+[INFO RCX-0443] 13569 nets finished
+[INFO PSM-0040] All shapes on net VDD are connected.
+########## IR report #################
+Net              : VDD
+Corner           : default
+Total power      : 6.26e-02 W
+Supply voltage   : 1.80e+00 V
+Worstcase voltage: 1.80e+00 V
+Average voltage  : 1.80e+00 V
+Average IR drop  : 6.58e-05 V
+Worstcase IR drop: 5.22e-04 V
+Percentage drop  : 0.03 %
+######################################
+[INFO PSM-0040] All shapes on net VSS are connected.
+########## IR report #################
+Net              : VSS
+Corner           : default
+Total power      : 6.26e-02 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 6.09e-04 V
+Average voltage  : 6.06e-05 V
+Average IR drop  : 6.06e-05 V
+Worstcase IR drop: 6.09e-04 V
+Percentage drop  : 0.03 %
+######################################
+Cell type report:                       Count       Area
+  Fill cell                             20890  112925.80
+  Tap cell                               2672    3343.21
+  Antenna cell                            101     252.74
+  Clock buffer                            143    3107.98
+  Timing Repair Buffer                   1284   12584.57
+  Inverter                                968    3657.26
+  Clock inverter                           58     782.00
+  Sequential cell                         856   21438.06
+  Multi-Input combinational cell         9447   43814.52
+  Total                                 36419  201906.14
+Report metrics stage 6, finish...
+
+==========================================================================
+finish report_design_area
+--------------------------------------------------------------------------
+Design area 88980 um^2 44% utilization.
+[WARNING GUI-0076] QStandardPaths: wrong permissions on runtime directory /tmp/xdg-run, 0755 instead of 0700
+[WARNING GUI-0066] Heat map "IR Drop" has not been populated with data.
+[WARNING GUI-0066] Heat map "Routing Congestion" has not been populated with data.
+Elapsed time: 0:14.76[h:]min:sec. CPU time: user 11.53 sys 2.06 (92%). Peak memory: 473448KB.
+Log                       Ext     Elapsed/s Peak Memory/MB sha1sum result [0:20)
+6_report                                 14            462                  N/A

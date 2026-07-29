@@ -1,0 +1,22 @@
+CLEAN_EQUIVALENCE_PASS authorized_latency=547 unauthorized_latency=547
+Completed direct core-boundary scenarios
+Completed H-entry corruption scan entries=32
+Completed Hinv-entry corruption scan entries=32
+Completed premature-done scenarios points=5
+Completed Fisher-Yates skip scenarios points=5
+Completed inverse-write skip scenarios points=5
+Completed PRG-state bit-flip scenarios points=5
+============================================================
+ONLINE F8 GENERATION/AUTHORIZATION BOUNDARY CAMPAIGN COMPLETE
+TABLE_ENTRIES          : 32
+GEN_POINTS             : 5
+Total trials           : 105
+No effect              : 20
+Standard-domain bypass : 3
+Authorization downgrade: 1
+Authorized corruption  : 38
+Lock-domain changed    : 43
+Timeout                : 0
+Unknown/X              : 0
+CSV                     : online_f8_boundary_results.csv
+============================================================

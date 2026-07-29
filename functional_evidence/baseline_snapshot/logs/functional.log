@@ -1,0 +1,4 @@
+VCD info: dumpfile baseline_snapshot_recommended.vcd opened for output.
+BASELINE_OK latency=74
+SNAPSHOT_RECOMMENDED_OK latency=75 reject=0
+PASS: baseline and recommended S10 forward-replay 128-bit tag-projection Snapshot

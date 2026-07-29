@@ -1,0 +1,20 @@
+OpenROAD 26Q3-771-g7cfb2105c9 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+read_liberty /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+link_design ascon128a_islock_post_online_f8
+read_sdc /work/results/sky130hd/ascon_islock_post_online_f8/base/1_2_yosys.sdc
+source /OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+eliminate_dead_logic
+Removed 0 unused instances and 0 unused nets.
+Design area 163198 um^2 100% utilization.
+write_db /work/results/sky130hd/ascon_islock_post_online_f8/base/1_synth.odb
+write_sdc -no_timestamp /work/results/sky130hd/ascon_islock_post_online_f8/base/1_synth.sdc
+Elapsed time: 0:00.79[h:]min:sec. CPU time: user 0.72 sys 0.07 (99%). Peak memory: 194276KB.
+Log                       Ext     Elapsed/s Peak Memory/MB sha1sum result [0:20)
+1_synth                   .odb            0            189 363b9e640c1f8ae54e7b
+1_synth                   .sdc                             fca8e550af2d0373c7da

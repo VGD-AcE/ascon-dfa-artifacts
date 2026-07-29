@@ -1,0 +1,32 @@
+Metric,Value
+design,IS-Lock POST-S-BOX Online Folded-8
+technology,SKY130HD
+corner,"TT, 25 C, 1.8 V"
+clock_mhz,100
+final_cell_area_um2,192825
+core_area_um2,464195
+die_area_um2,493991
+stdcell_count,33581
+sequential_cell_count,1488
+utilization,0.415396
+setup_wns_ns,2.47731
+setup_tns_ns,0
+hold_wns_ns,0.277194
+hold_tns_ns,0
+gate_level_cycles_min,464
+gate_level_cycles_max,525
+gate_level_cycles_average,479.125
+h_generation_cycles_min,371
+h_generation_cycles_max,432
+h_generation_cycles_average,386.125
+vcd_annotated_pins,91346
+vcd_unannotated_pins,325
+vcd_annotation_percent,99.6455
+vcd_sequential_power_w,0.00632
+vcd_combinational_power_w,0.00365
+vcd_clock_power_w,0.00873
+vcd_total_power_w,0.01870
+captured_window_energy_nj_per_vector,89.9938
+fixed_input_clean_reference_cycles,547
+vectorless_diagnostic_power_w,0.0162706
+functional_test,PASS

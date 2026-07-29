@@ -1,0 +1,4 @@
+Total trials: 3841
+One-sided faults: 1600 trials; 444 correct outputs released, 1156 faulty outputs rejected, 0 faulty outputs released.
+Matched faults: 960 trials; 738 faulty outputs released.
+Data-control faults: 1280 trials; 512 faulty outputs released.

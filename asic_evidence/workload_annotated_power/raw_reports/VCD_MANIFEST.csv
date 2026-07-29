@@ -1,0 +1,5 @@
+design,expected_vcd_filename,vectors,scope,simulation,annotated_pins,unannotated_pins,annotation_percent,included,reason
+baseline,baseline_8vec_activity.vcd,8,tb_power/dut,zero-delay post-route gate-level VCD,40236,101,99.7496,no,Raw VCD files are excluded under the 100 MB repository budget; reproduction scripts regenerate them.
+snapshot,snapshot_8vec_activity.vcd,8,tb_power/dut,zero-delay post-route gate-level VCD,46598,137,99.7069,no,Raw VCD files are excluded under the 100 MB repository budget; reproduction scripts regenerate them.
+offline_f4,offline_f4_8vec_activity.vcd,8,tb_power/dut,zero-delay post-route gate-level VCD,60123,228,99.6222,no,Raw VCD files are excluded under the 100 MB repository budget; reproduction scripts regenerate them.
+online_f8,online_f8_8vec_activity.vcd,8,tb_power/dut,zero-delay post-route gate-level VCD,91346,325,99.6455,no,Raw VCD files are excluded under the 100 MB repository budget; reproduction scripts regenerate them.

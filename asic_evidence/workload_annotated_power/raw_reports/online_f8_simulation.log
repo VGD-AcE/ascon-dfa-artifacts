@@ -1,0 +1,13 @@
+# Reviewer-facing simulation transcript
+# Eight deterministic vectors; zero-delay final-netlist simulation
+# Verbose simulator startup text and VCD event data are omitted.
+VCD scope: tb_power/dut
+vector=0 latency_cycles=470 hgen_cycle=377 auth_valid=1 ct=cb34d04660a66dbfbe9c856601f5b8aa51a499b55ac8f7fbefbc331a613ee9cd tag=fd191750a47f211c0a15ed28173d7caa
+vector=1 latency_cycles=488 hgen_cycle=395 auth_valid=1 ct=0a3ea45e0bea6a5a81668aa862ff8fc2fd297fb41dd16c43ba73dc2b1972c2a7 tag=9fb3b489727d9404ee3b21fc64809ab4
+vector=2 latency_cycles=479 hgen_cycle=386 auth_valid=1 ct=4931650e8ce90b751439e29178254f2636ba22882fd3c717bac414036d33ec19 tag=dad9700863e9d302fc23f1b32241b917
+vector=3 latency_cycles=464 hgen_cycle=371 auth_valid=1 ct=8f1fb57164f56a6559ccad2a966adadafcc948963626729be3b234a7b4994899 tag=b8a9c66f9f95c5ccbe36e46694151d53
+vector=4 latency_cycles=473 hgen_cycle=380 auth_valid=1 ct=bc8d95d2f036ef6aaf04d5959d993125564f21074708065849eb0beb25c8159b tag=53fcdcc0c1e84a7c826284ff083c3467
+vector=5 latency_cycles=467 hgen_cycle=374 auth_valid=1 ct=45cd890e82d5cf1aeef191fd293e8c8abb109360f8761f3c78a99373bf70d097 tag=31593708a770805e9182a703c4a03f1f
+vector=6 latency_cycles=525 hgen_cycle=432 auth_valid=1 ct=a11962ae4a44cb561d3ed8c04207ac766002dbc96ed18afbce82fff56231837f tag=fec8450e581b0de4be3b2948a6d171c0
+vector=7 latency_cycles=467 hgen_cycle=374 auth_valid=1 ct=24e40b89c259a56ddd5a0b7be91cb6f037fb2a6a07d565995e152afbcff216fc tag=02f6fdc2d5f8245924ba110107bcd54e
+PASS online_f8 vectors=8

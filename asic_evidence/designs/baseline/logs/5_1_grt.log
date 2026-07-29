@@ -1,0 +1,309 @@
+OpenROAD 26Q3-771-g7cfb2105c9 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+read_liberty /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /work/results/sky130hd/ascon_base/base/4_cts.odb
+read_sdc /work/results/sky130hd/ascon_base/base/4_cts.sdc
+source /OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+pin_access
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+[WARNING DRT-0120] Large net _03353_ has 118 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net769 has 127 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net1265 has 124 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net1304 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net1380 has 166 pins which may impact routing performance. Consider optimization.
+
+Design:                   ascon128a_base_fpga
+Die area:                 ( 0 0 ) ( 470185 470185 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     15428
+Number of terminals:      1158
+Number of snets:          2
+Number of nets:           13569
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 106.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 250809.
+[INFO DRT-0033] mcon shape region query size = 149533.
+[INFO DRT-0033] met1 shape region query size = 45749.
+[INFO DRT-0033] via shape region query size = 13695.
+[INFO DRT-0033] met2 shape region query size = 8823.
+[INFO DRT-0033] via2 shape region query size = 10956.
+[INFO DRT-0033] met3 shape region query size = 8767.
+[INFO DRT-0033] via3 shape region query size = 10956.
+[INFO DRT-0033] met4 shape region query size = 3317.
+[INFO DRT-0033] via4 shape region query size = 545.
+[INFO DRT-0033] met5 shape region query size = 611.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0078]   Complete 776 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0081]   Complete 106 unique inst patterns.
+[INFO DRT-0084]   Complete 7747 groups.
+#scanned instances     = 15428
+#unique  instances     = 106
+#stdCellGenAp          = 3332
+#stdCellValidPlanarAp  = 25
+#stdCellValidViaAp     = 2210
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 38986
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:02:54, elapsed time = 00:00:43, memory = 195.33 (MB), peak = 197.92 (MB)
+Took 44 seconds: pin_access
+global_route -congestion_report_file /work/reports/sky130hd/ascon_base/base/congestion.rpt -congestion_iterations 30 -congestion_report_iter_step 5 -verbose
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 11991
+[INFO GRT-0019] Found 108 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 166
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal      65135         50439          22.56%
+met2       Vertical        59498         45763          23.08%
+met3       Horizontal      43442         33923          21.91%
+met4       Vertical        29485         21627          26.65%
+met5       Horizontal       6560          4625          29.50%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove congestion.
+[INFO GRT-0102] Start extra iteration 1/30
+[INFO GRT-0102] Start extra iteration 2/30
+[INFO GRT-0102] Start extra iteration 3/30
+[INFO GRT-0102] Start extra iteration 4/30
+[INFO GRT-0197] Via related to pin nodes: 61590
+[INFO GRT-0198] Via related Steiner nodes: 1345
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 79238
+[INFO GRT-0112] Final usage 3D: 313594
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Congestion
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1             50439         30427           60.32%             0 /  0 /  0
+met2             45763         30148           65.88%             0 /  0 /  0
+met3             33923          8052           23.74%             0 /  0 /  0
+met4             21627          7205           33.31%             0 /  0 /  0
+met5              4625            48            1.04%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total           156377         75880           48.52%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 709251 um
+[INFO GRT-0014] Routed nets: 13567
+[INFO GRT-0303] Global routing runtime = 00:00:01
+estimate_parasitics -global_routing
+Report metrics stage 5, global route pre repair design...
+
+==========================================================================
+global route pre repair design report_design_area
+--------------------------------------------------------------------------
+Design area 88728 um^2 44% utilization.
+Perform buffer insertion and gate resizing...
+repair_design -verbose
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     13663
+     1000 |     +0.0% |       0 |       0 |             0 |     12663
+     2000 |     +0.0% |       0 |       0 |             0 |     11663
+     3000 |     +0.0% |       0 |       0 |             0 |     10663
+     4000 |     +0.0% |       0 |       0 |             0 |      9663
+     5000 |     +0.0% |       0 |       0 |             0 |      8663
+     6000 |     +0.0% |       0 |       0 |             0 |      7663
+     7000 |     +0.0% |       0 |       0 |             0 |      6663
+     8000 |     +0.0% |       0 |       0 |             0 |      5663
+[WARNING RSZ-0104] Net _11077_ only has one pin. Check if it is intended to be dangling.
+     9000 |     +0.0% |       0 |       0 |             0 |      4663
+    10000 |     +0.0% |       0 |       0 |             0 |      3663
+[WARNING RSZ-0104] Net _11076_ only has one pin. Check if it is intended to be dangling.
+    11000 |     +0.0% |       0 |       0 |             0 |      2663
+    12000 |     +0.0% |       0 |       0 |             0 |      1663
+    13000 |     +0.0% |       0 |       0 |             0 |       663
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0504] Runtime: 0.67s
+Report metrics stage 5, global route post repair design...
+
+==========================================================================
+global route post repair design report_design_area
+--------------------------------------------------------------------------
+Design area 88728 um^2 44% utilization.
+global_route -start_incremental
+detailed_placement
+[INFO DPL-0006] Core area: 201906.14 um^2
+[INFO DPL-0007] Movable instances area: 85384.39 um^2
+[INFO DPL-0008] Fixed instances area within core: 3343.21 um^2
+[INFO DPL-0009] Utilization: 43.9%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 15428 cells
+[INFO DPL-0500] Runtime: 0.08s
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL          472189.5 u
+legalized HPWL         472189.5 u
+delta HPWL                    0 %
+
+global_route -end_incremental -congestion_report_file /work/reports/sky130hd/ascon_base/base/congestion_post_repair_design.rpt
+Repair setup and hold violations...
+estimate_parasitics -global_routing
+repair_timing -setup_margin 0 -hold_margin 0 -repair_tns 100 -verbose
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0505] Runtime: 0.46s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.13s
+Report metrics stage 5, global route post repair timing...
+
+==========================================================================
+global route post repair timing report_design_area
+--------------------------------------------------------------------------
+Design area 88728 um^2 44% utilization.
+global_route -start_incremental
+detailed_placement
+[INFO DPL-0006] Core area: 201906.14 um^2
+[INFO DPL-0007] Movable instances area: 85384.39 um^2
+[INFO DPL-0008] Fixed instances area within core: 3343.21 um^2
+[INFO DPL-0009] Utilization: 43.9%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 15428 cells
+[INFO DPL-0500] Runtime: 0.08s
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL          472189.5 u
+legalized HPWL         472189.5 u
+delta HPWL                    0 %
+
+check_placement -verbose
+global_route -end_incremental -congestion_report_file /work/reports/sky130hd/ascon_base/base/congestion_post_repair_timing.rpt
+estimate_parasitics -global_routing
+global_route -start_incremental
+global_route -end_incremental -congestion_report_file /work/reports/sky130hd/ascon_base/base/congestion_post_recover_power.rpt
+Repair antennas...
+[INFO GRT-0012] Found 125 antenna violations.
+[INFO GRT-0302] Inserted 56 jumpers for 51 nets.
+[INFO GRT-0012] Found 74 antenna violations.
+[WARNING GRT-0243] Unable to repair antennas on net with diodes.
+[INFO DPL-0006] Core area: 201906.14 um^2
+[INFO DPL-0007] Movable instances area: 84633.67 um^2
+[INFO DPL-0008] Fixed instances area within core: 4279.10 um^2
+[INFO DPL-0009] Utilization: 44.0%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 15502 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |         18 |         4 |        14
+        1 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 1.
+[INFO DPL-0500] Runtime: 0.18s
+[INFO GRT-0015] Inserted 74 diodes.
+[INFO GRT-0012] Found 0 antenna violations.
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Estimate parasitics...
+estimate_parasitics -global_routing
+Report metrics stage 5, global route...
+
+==========================================================================
+global route report_design_area
+--------------------------------------------------------------------------
+Design area 88913 um^2 44% utilization.
+[INFO FLW-0007] clock core_clock period 10.000000
+[INFO FLW-0008] Clock core_clock period 4.904
+[INFO FLW-0009] Clock core_clock slack 4.838
+write_sdc -no_timestamp /work/results/sky130hd/ascon_base/base/updated_clks.sdc
+[INFO FLW-0011] Path endpoint path count 2267
+write_db /work/results/sky130hd/ascon_base/base/5_1_grt.odb
+write_sdc -no_timestamp /work/results/sky130hd/ascon_base/base/5_1_grt.sdc
+Elapsed time: 1:15.31[h:]min:sec. CPU time: user 240.66 sys 6.31 (327%). Peak memory: 516852KB.
+Log                       Ext     Elapsed/s Peak Memory/MB sha1sum result [0:20)
+5_1_grt                   .odb           75            504 96eb587b82a7a864a0b6
+5_1_grt                   .sdc                             4d397941fe62d95b3dbd

@@ -1,0 +1,104 @@
+[2026-07-25 15:20:14.341] [miter_logger] [info] MiterStrategy::run starting
+[2026-07-25 15:20:14.341] [miter_logger] [info] Collecting POs for design 0: ascon128a_islock_post_offline_f4
+
+[2026-07-25 15:20:14.387] [miter_logger] [info] Collected 2137 PIs for design 0
+
+[2026-07-25 15:20:14.387] [miter_logger] [info] Collected 2114 POs for design 0
+
+[2026-07-25 15:20:14.387] [miter_logger] [info] design 0 PI summary by model/term (2137 total terminals, 17 unique rows):
+| Model                            | Term     | Count |
+|----------------------------------|----------|-------|
+| sky130_fd_sc_hd__dfrtp_1         | Q        |   847 |
+| ascon128a_islock_post_offline_f4 | ad       |   256 |
+| ascon128a_islock_post_offline_f4 | pt       |   256 |
+| ascon128a_islock_post_offline_f4 | H        |   160 |
+| ascon128a_islock_post_offline_f4 | Hinv     |   160 |
+| ascon128a_islock_post_offline_f4 | key      |   128 |
+| ascon128a_islock_post_offline_f4 | nonce    |   128 |
+| ascon128a_islock_post_offline_f4 | hk       |    80 |
+| ascon128a_islock_post_offline_f4 | lock_key |    80 |
+| sky130_fd_sc_hd__conb_1          | HI       |    11 |
+| sky130_fd_sc_hd__conb_1          | LO       |    11 |
+| sky130_fd_sc_hd__dfrtp_2         | Q        |     8 |
+| sky130_fd_sc_hd__dfrtp_4         | Q        |     8 |
+| ascon128a_islock_post_offline_f4 | clk      |     1 |
+| ascon128a_islock_post_offline_f4 | rst_n    |     1 |
+| ascon128a_islock_post_offline_f4 | start    |     1 |
+| sky130_fd_sc_hd__dfstp_2         | Q        |     1 |
+
+[2026-07-25 15:20:14.387] [miter_logger] [info] design 0 PO summary by model/term (2114 total terminals, 12 unique rows):
+| Model                            | Term       | Count |
+|----------------------------------|------------|-------|
+| sky130_fd_sc_hd__dfrtp_1         | CLK        |   847 |
+| sky130_fd_sc_hd__dfrtp_1         | D          |   847 |
+| ascon128a_islock_post_offline_f4 | ct         |   256 |
+| ascon128a_islock_post_offline_f4 | tag        |   128 |
+| sky130_fd_sc_hd__dfrtp_2         | CLK        |     8 |
+| sky130_fd_sc_hd__dfrtp_2         | D          |     8 |
+| sky130_fd_sc_hd__dfrtp_4         | CLK        |     8 |
+| sky130_fd_sc_hd__dfrtp_4         | D          |     8 |
+| ascon128a_islock_post_offline_f4 | auth_valid |     1 |
+| ascon128a_islock_post_offline_f4 | done       |     1 |
+| sky130_fd_sc_hd__dfstp_2         | CLK        |     1 |
+| sky130_fd_sc_hd__dfstp_2         | D          |     1 |
+
+[2026-07-25 15:20:14.387] [miter_logger] [info] Collecting POs for design 1: ascon128a_islock_post_offline_f4
+
+[2026-07-25 15:20:14.432] [miter_logger] [info] Collected 2137 PIs for design 1
+
+[2026-07-25 15:20:14.432] [miter_logger] [info] Collected 2114 POs for design 1
+
+[2026-07-25 15:20:14.432] [miter_logger] [info] design 1 PI summary by model/term (2137 total terminals, 17 unique rows):
+| Model                            | Term     | Count |
+|----------------------------------|----------|-------|
+| sky130_fd_sc_hd__dfrtp_1         | Q        |   847 |
+| ascon128a_islock_post_offline_f4 | ad       |   256 |
+| ascon128a_islock_post_offline_f4 | pt       |   256 |
+| ascon128a_islock_post_offline_f4 | H        |   160 |
+| ascon128a_islock_post_offline_f4 | Hinv     |   160 |
+| ascon128a_islock_post_offline_f4 | key      |   128 |
+| ascon128a_islock_post_offline_f4 | nonce    |   128 |
+| ascon128a_islock_post_offline_f4 | hk       |    80 |
+| ascon128a_islock_post_offline_f4 | lock_key |    80 |
+| sky130_fd_sc_hd__conb_1          | HI       |    11 |
+| sky130_fd_sc_hd__conb_1          | LO       |    11 |
+| sky130_fd_sc_hd__dfrtp_2         | Q        |     8 |
+| sky130_fd_sc_hd__dfrtp_4         | Q        |     8 |
+| ascon128a_islock_post_offline_f4 | clk      |     1 |
+| ascon128a_islock_post_offline_f4 | rst_n    |     1 |
+| ascon128a_islock_post_offline_f4 | start    |     1 |
+| sky130_fd_sc_hd__dfstp_2         | Q        |     1 |
+
+[2026-07-25 15:20:14.432] [miter_logger] [info] design 1 PO summary by model/term (2114 total terminals, 12 unique rows):
+| Model                            | Term       | Count |
+|----------------------------------|------------|-------|
+| sky130_fd_sc_hd__dfrtp_1         | CLK        |   847 |
+| sky130_fd_sc_hd__dfrtp_1         | D          |   847 |
+| ascon128a_islock_post_offline_f4 | ct         |   256 |
+| ascon128a_islock_post_offline_f4 | tag        |   128 |
+| sky130_fd_sc_hd__dfrtp_2         | CLK        |     8 |
+| sky130_fd_sc_hd__dfrtp_2         | D          |     8 |
+| sky130_fd_sc_hd__dfrtp_4         | CLK        |     8 |
+| sky130_fd_sc_hd__dfrtp_4         | D          |     8 |
+| ascon128a_islock_post_offline_f4 | auth_valid |     1 |
+| ascon128a_islock_post_offline_f4 | done       |     1 |
+| sky130_fd_sc_hd__dfstp_2         | CLK        |     1 |
+| sky130_fd_sc_hd__dfstp_2         | D          |     1 |
+
+[2026-07-25 15:20:14.432] [miter_logger] [info] normalizeInputs: starting
+[2026-07-25 15:20:14.434] [miter_logger] [info] size of common inputs: 2137
+[2026-07-25 15:20:14.434] [miter_logger] [info] size of diff0 inputs: 0
+[2026-07-25 15:20:14.434] [miter_logger] [info] size of diff1 inputs: 0
+[2026-07-25 15:20:14.434] [miter_logger] [info] normalizeOutputs: starting
+[2026-07-25 15:20:14.436] [miter_logger] [info] size of common outputs: 2114
+[2026-07-25 15:20:14.436] [miter_logger] [info] size of diff0 outputs: 0
+[2026-07-25 15:20:14.436] [miter_logger] [info] size of diff1 outputs: 0
+[2026-07-25 15:20:14.436] [miter_logger] [info] size of PIs in circuit 0: 2137
+[2026-07-25 15:20:14.436] [miter_logger] [info] size of PIs in circuit 1: 2137
+[2026-07-25 15:20:14.436] [miter_logger] [info] size of POs in circuit 0: 2114
+[2026-07-25 15:20:14.436] [miter_logger] [info] size of POs in circuit 1: 2114
+[2026-07-25 15:20:14.818] [miter_logger] [info] Building miter expression
+[2026-07-25 15:20:14.818] [miter_logger] [info] Finished building miter expression
+[2026-07-25 15:20:14.818] [miter_logger] [info] SAT solver starting
+[2026-07-25 15:20:14.818] [miter_logger] [info] SAT solver finished: UNSAT
+[2026-07-25 15:20:14.818] [miter_logger] [info] Circuits are IDENTICAL
